@@ -42,14 +42,8 @@
 <!-- ================================================================ -->
 
 <p align="center">
-  <a href="https://github.com/Gana-Y">
-    <img src="https://img.shields.io/badge/GITHUB-%23000000.svg?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>&nbsp;
   <a href="https://www.linkedin.com/in/ganesh-yandigeri">
     <img src="https://img.shields.io/badge/LINKEDIN-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://x.com/Ganesh821060">
-    <img src="https://img.shields.io/badge/X_(TWITTER)-%23000000.svg?style=for-the-badge&logo=X&logoColor=white"/>
   </a>&nbsp;
   <a href="mailto:ganeshyandigeri1@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
